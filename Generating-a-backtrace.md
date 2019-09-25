@@ -65,5 +65,6 @@ At this point:
 - Run `gdb twinkle <core-dump-file-location>`
 - Type `set logging on`
 - Type `thread apply all backtrace`
+- Press `c` and `Enter`
 - Type `quit`
 
