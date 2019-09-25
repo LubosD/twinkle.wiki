@@ -38,7 +38,7 @@ generating a backtrace, and is best suited if you can easily trigger the bug.
 - If Twinkle is hung, make it crash by pressing CTRL and `\`
 - Type `thread apply all backtrace`
 - Press `c` and `Enter`
-- Type `quit`
+- Type `quit` (answer `y` if you are asked to confirm)
 
 You can then provide us with a copy of the `gdb.txt` file that was created.
 
@@ -66,5 +66,5 @@ At this point:
 - Type `set logging on`
 - Type `thread apply all backtrace`
 - Press `c` and `Enter`
-- Type `quit`
+- Type `quit` (answer `y` if you are asked to confirm)
 
