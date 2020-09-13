@@ -33,11 +33,12 @@ generating a backtrace, and is best suited if you can easily trigger the bug.
 
 - Run `gdb twinkle`
 - Type `set logging on`
+- Type `set pagination off`
+- Type `handle SIG32 noprint`
 - Type `run`
 - Trigger the bug that makes Twinkle hang or crash
 - If Twinkle is hung, make it crash by pressing CTRL and `\`
 - Type `thread apply all backtrace`
-- Press `c` and `Enter`
 - Type `quit` (answer `y` if you are asked to confirm)
 
 You can then provide us with a copy of the `gdb.txt` file that was created.
